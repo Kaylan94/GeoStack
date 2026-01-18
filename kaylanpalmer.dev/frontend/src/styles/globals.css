@@ -1,0 +1,30 @@
+
+@import "tailwindcss";
+
+@theme {
+  --color-bg: #0b0d10;
+  --color-panel: #11141a;
+  --color-accent: #4fd1c5;
+}
+
+/* Base dark theme */
+@layer base {
+  html {
+    background-color: var(--color-bg);
+    color: var(--color-neutral-100, #e5e5e5);
+  }
+
+  body {
+    @apply antialiased;
+  }
+}
+
+/* Subtle grid background utility */
+@layer utilities {
+  .bg-grid {
+    background-image:
+      linear-gradient(to right, rgba(255, 255, 255, 0.03) 1px, transparent 1px),
+      linear-gradient(to bottom, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
+    background-size: 40px 40px;
+  }
+}
