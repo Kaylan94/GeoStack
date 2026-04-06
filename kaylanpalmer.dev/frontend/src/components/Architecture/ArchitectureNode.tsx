@@ -11,7 +11,7 @@ export default function ArchitectureNode({ node, active, onClick }: Props) {
   return (
     <div
       onClick={onClick}
-      className="rounded-xl border border-neutral-800 bg-neutral-900/40 p-6 cursor-pointer hover:border-neutral-700"
+      className="rounded-xl border border-neutral-800 bg-neutral-900/40 p-6 cursor-pointer hover:border-teal-700"
     >
       <h3 className="text-lg font-medium">{node.title}</h3>
       <p className="mt-2 text-sm text-neutral-400">{node.description}</p>

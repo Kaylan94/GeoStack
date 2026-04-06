@@ -7,8 +7,8 @@ export default function LiveCoordinates() {
 
   useEffect(() => {
     const id = setInterval(() => {
-      setLat((v) => +(v + (Math.random() - 0.5) * 0.00001).toFixed(6));
-      setLon((v) => +(v + (Math.random() - 0.5) * 0.00001).toFixed(6));
+      setLat((v) => +(v + (Math.random() - 0.5) * 0.0011).toFixed(6));
+      setLon((v) => +(v + (Math.random() - 0.5) * 0.0011).toFixed(6));
     }, 1200);
 
     return () => clearInterval(id);

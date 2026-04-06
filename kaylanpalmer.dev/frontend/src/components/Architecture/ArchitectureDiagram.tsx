@@ -17,7 +17,7 @@ export default function ArchitectureDiagram() {
           How I structure, scale, and operate production systems.
         </p>
       </header>
-
+    
       <div className="grid gap-6">
         {architecture.map((node) => (
           <ArchitectureNode

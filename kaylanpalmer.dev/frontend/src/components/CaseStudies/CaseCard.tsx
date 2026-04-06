@@ -15,7 +15,7 @@ export default function CaseCard({
   return (
     <div
       onClick={onToggle}
-      className="cursor-pointer rounded-xl border border-neutral-800 bg-neutral-900/40 p-6 transition hover:border-neutral-700"
+      className="cursor-pointer rounded-xl border border-neutral-800 bg-neutral-900/40 p-6 transition hover:border-teal-700"
     >
       <h3 className="text-lg font-medium">{cas.title}</h3>
       <p className="mt-2 text-sm text-neutral-400">{cas.overview}</p>

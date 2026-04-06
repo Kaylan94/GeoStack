@@ -1,8 +1,9 @@
 import { useState } from "react";
-import { capabilities } from "./skills";
+// import { Skills } from "./skills";
+import { capabilities } from "./capabilities";
 import CapabilityCard from "./CapabilityCard";
 
-export default function SkillsMatrix() {
+export default function CapabilityMatrix() {
   const [active, setActive] = useState<string | null>(null);
 
   return (
@@ -14,7 +15,6 @@ export default function SkillsMatrix() {
           pipelines to production APIs and user-facing platforms.
         </p>
       </header>
-
       <div className="grid gap-6 md:grid-cols-2">
         {capabilities.map((cap) => (
           <CapabilityCard

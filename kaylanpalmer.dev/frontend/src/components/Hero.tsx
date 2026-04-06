@@ -4,10 +4,10 @@ import LiveCoordinates from "./LiveCoordinates";
 
 export default function Hero() {
   const prefersReducedMotion = useReducedMotion();
-  const { x, y } = useMouseParallax(30);
+  const { x, y } = useMouseParallax(50);
 
   return (
-    <section className="relative h-screen overflow-hidden bg-grid">
+    <section className="relative h-screen overflow-hidden bg-grid bg-twilight-900/50">
       {/* Animated grid drift */}
       <motion.div
         aria-hidden
